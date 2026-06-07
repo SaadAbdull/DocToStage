@@ -1,8 +1,8 @@
-# SlideForge
+# DocToStage
 
 > **93% faster slide creation** — from 40 minutes of manual work to under 3 minutes, automatically.
 
-SlideForge was built for a university professor who was spending 40 minutes per topic manually copying course content from Word documents into PowerPoint — formatting text, applying colours, setting up animations, and writing speaker notes by hand, one slide at a time.
+DocToStage was built for a university professor who was spending 40 minutes per topic manually copying course content from Word documents into PowerPoint — formatting text, applying colours, setting up animations, and writing speaker notes by hand, one slide at a time.
 
 This script eliminated that entirely. Drop in a Word document, run one command, get a fully styled and animated presentation in 2–3 minutes.
 
@@ -18,7 +18,7 @@ The professor had a consistent workflow for every topic:
 - Doing this manually took **~40 minutes per document**
 - Across an entire course, that adds up to hours of repetitive formatting work
 
-SlideForge automates every step of that process. The professor now runs a single command and the presentation is ready.
+DocToStage automates every step of that process. The professor now runs a single command and the presentation is ready.
 
 **Time saved per document: ~37–38 minutes**
 **Time reduction: 93%**
